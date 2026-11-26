@@ -8,7 +8,6 @@ no backend; o app só exibe dados e envia ações.
 
 1. **Login** com e-mail e senha (JWT da API). O token fica no armazenamento seguro do
    aparelho e a sessão é restaurada ao reabrir o app (`GET /auth/me`).
-2. **Mesas**: livre, ocupada ou aguardando fechamento. Tocar numa mesa livre abre uma comanda.
 3. **Comanda**: pedidos com status, valores calculados pela API, entregar pedido pronto,
    cancelar pedido pendente e pedir a conta.
 4. **Novo pedido**: cardápio disponível por categoria, quantidades, observação por item e
@@ -18,7 +17,6 @@ no backend; o app só exibe dados e envia ações.
 6. **Sair** apaga o token. Se a API recusar o token (expirado, usuário desativado), o app
    volta ao login avisando.
 
-Mesas, prontos e comanda se atualizam sozinhos a cada 10 s (o mesmo intervalo do quadro da cozinha no web) enquanto estão na tela, e
 também com "puxar para atualizar".
 
 ## Requisitos

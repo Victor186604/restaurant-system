@@ -48,7 +48,6 @@ enum StatusMesa {
 
 enum StatusComanda {
   aberta('ABERTA', 'Aberta'),
-  fechamentoSolicitado('FECHAMENTO_SOLICITADO', 'Aguardando fechamento'),
   fechada('FECHADA', 'Fechada'),
   cancelada('CANCELADA', 'Cancelada');
 
@@ -85,7 +84,6 @@ enum StatusPedido {
 enum SituacaoMesa {
   livre('Livre'),
   ocupada('Ocupada'),
-  aguardandoFechamento('Aguardando fechamento');
 
   const SituacaoMesa(this.rotulo);
 

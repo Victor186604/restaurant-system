@@ -53,6 +53,7 @@ O sistema deverá permitir que diferentes clientes interajam com os mesmos dados
 
 1. Backend (API NestJS): veja [`backend/README.md`](backend/README.md).
 2. Cliente web (cozinha e gerência): veja [`web/README.md`](web/README.md).
+3. Aplicativo do garçom (Flutter): veja [`mobile/README.md`](mobile/README.md).
 
 Contrato da API (autenticação, permissões e endpoints): [`docs/contrato-api.md`](docs/contrato-api.md).
 
@@ -60,4 +61,5 @@ Contrato da API (autenticação, permissões e endpoints): [`docs/contrato-api.m
 
 - Checkpoint 1 — Backend: API REST, modelo de dados e regras de negócio.
 - Checkpoint 2 — Cliente web: autenticação JWT, cozinha, salão, comandas e cardápio.
-- Próxima etapa — Aplicativo mobile (Flutter) do garçom.
+- Checkpoint 3 — App mobile (Flutter) do garçom: sessão JWT, mesas, comandas, pedidos e prontos.
+- Etapa 5 — Integração: rótulos, cores e intervalo de atualização alinhados entre web e mobile; relatório final e vídeo.

@@ -102,3 +102,18 @@ cuja `comandaAtiva.status` é `FECHAMENTO_SOLICITADO` (já retornado por `GET /m
 
 O botão "Fechar comanda" é exibido quando `resumo.podeFechar === true` (calculado pela API) e o
 perfil é `GERENTE` ou `ADMIN`; a decisão final é sempre da API (`403`/`409` se não permitido).
+
+## Endpoints usados pelo aplicativo do garçom (Checkpoint 3)
+
+O app Flutter usa a mesma API, sem nenhum endpoint novo. O garçom é sempre o usuário do token.
+
+| Tela | Endpoints |
+|---|---|
+| Login / sessão | `POST /auth/login`; `GET /auth/me` ao reabrir o app com token salvo |
+| Mesas | `GET /mesas`; `POST /comandas` (abrir comanda em mesa livre) |
+| Comanda | `GET /comandas/:id`; `POST /comandas/:id/solicitar-fechamento`; `PATCH /pedidos/:id/status` com `ENTREGUE` ou `CANCELADO` |
+| Novo pedido | `GET /produtos?disponivel=true`; `POST /pedidos` |
+| Prontos | `GET /pedidos?status=PRONTO`; `PATCH /pedidos/:id/status` com `ENTREGUE` |
+
+O perfil `COZINHA` não usa o app (a API recusa as rotas do garçom com `403`); o app avisa e
+orienta a usar o painel web. Fechar a comanda continua sendo da gerência, no painel web.

@@ -17,7 +17,7 @@ import { gerarHashSenha } from '../src/common/utils/password.util.js';
 
 const connectionString = process.env['DATABASE_URL'];
 if (!connectionString) {
-  throw new Error('DATABASE_URL não definida. Copie ..env para .env.');
+  throw new Error('DATABASE_URL não definida. Copie .env.example para .env.');
 }
 
 const prisma = new PrismaClient({

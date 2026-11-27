@@ -10,6 +10,7 @@ import '../nucleo/formato.dart';
 import '../tema.dart';
 import 'comanda_tela.dart';
 
+/// Salão: mesas da API com situação livre, ocupada ou aguardando fechamento.
 class MesasTela extends StatelessWidget {
   const MesasTela({super.key});
 
@@ -55,6 +56,7 @@ class _GradeMesas extends StatelessWidget {
                 _Legenda(cor: Cores.grafite, texto: 'Ocupadas: ${_contar(SituacaoMesa.ocupada)}'),
                 _Legenda(
                   cor: Cores.acafrao,
+                  texto: 'Aguardando fechamento: ${_contar(SituacaoMesa.aguardandoFechamento)}',
                 ),
               ],
             ),
@@ -67,6 +69,7 @@ class _GradeMesas extends StatelessWidget {
               maxCrossAxisExtent: 200,
               mainAxisSpacing: 12,
               crossAxisSpacing: 12,
+              mainAxisExtent: 148,
             ),
             delegate: SliverChildBuilderDelegate(
               (context, indice) => _CartaoMesa(

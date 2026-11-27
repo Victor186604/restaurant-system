@@ -20,4 +20,6 @@ class Config {
   }
 
   /// Intervalo da atualização automática das listas (mesas, prontos, comanda).
+  /// Mesmo intervalo do quadro da cozinha no painel web.
+  static const Duration intervaloAtualizacao = Duration(seconds: 10);
 }

@@ -214,6 +214,7 @@ class _NovoPedidoTelaState extends State<NovoPedidoTela> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
+                      '${itens == 1 ? '1 item' : '$itens itens'} · total estimado',
                       style: textos.bodyMedium?.copyWith(color: Cores.texto2),
                     ),
                     Text(

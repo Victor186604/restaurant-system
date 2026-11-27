@@ -23,7 +23,7 @@ Pré-requisito: a API rodando (veja [`backend/README.md`](../backend/README.md))
 ```bash
 cd web
 npm install
-cp ..env ..env     # Windows (PowerShell): Copy-Item ..env ..env
+cp .env.example .env.local     # Windows (PowerShell): Copy-Item .env.example .env.local
 npm run dev                    # http://localhost:3001
 ```
 

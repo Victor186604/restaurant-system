@@ -24,7 +24,7 @@ cd backend
 npm install
 
 # 2. Variáveis de ambiente
-cp ..env .env        # Windows (PowerShell): Copy-Item ..env .env
+cp .env.example .env        # Windows (PowerShell): Copy-Item .env.example .env
 #    Ajuste DATABASE_URL se não for usar o docker-compose e gere o JWT_SECRET:
 #    node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"
 #    (cole o resultado em JWT_SECRET="..." no .env; a API não inicia sem ele)

@@ -40,7 +40,7 @@ interface Opcoes {
 function urlBase(): string {
   const url = process.env.API_URL;
   if (!url) {
-    throw new ApiError(500, 'API_URL não configurada. Copie web/..env para web/..env.');
+    throw new ApiError(500, 'API_URL não configurada. Copie web/.env.example para web/.env.local.');
   }
   return url.replace(/\/+$/, '');
 }
